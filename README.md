@@ -1,8 +1,8 @@
-# Inlämningsuppgift 2 – Veterinärklinik (`vetclinic`)
+# Inlämningsuppgift 2 – Veterinärklinik
 
 ## Del A
 
-### Uppgift 1 – Upprepning av data och uppdateringsproblem
+### Uppgift 1
 
 Det finns upprepning på flera ställen i tabellen. Ett av dem är
 telefonnumren. Anna Bergs telefonnummer (070-111 11 11) står på tre
@@ -13,7 +13,7 @@ som är rätt.
 
 ## Del B
 
-### Uppgift 5 – Felmeddelanden
+### Uppgift 5
 
 **Brott mot FOREIGN KEY:**
 
@@ -30,7 +30,7 @@ Klistra in felmeddelandet här
 
 ## Del C
 
-### Uppgift 7 – JDBC och JPA/Hibernate
+### Uppgift 7
 
 **SQL från JDBC:**
 
