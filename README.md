@@ -18,15 +18,16 @@ som är rätt.
 **Brott mot FOREIGN KEY:**
 
 ```text
-Klistra in felmeddelandet här
+[23000][1452] Cannot add or update a child row: a foreign key
+constraint fails (`vetclinic`.`pet`, CONSTRAINT `pet_ibfk_1`
+FOREIGN KEY (`owner_id`) REFERENCES `owner` (`owner_id`))
 ```
 
-**Brott mot CHECK eller UNIQUE:**
+**Brott mot UNIQUE:**
 
 ```text
-Klistra in felmeddelandet här
+[23000][1062] Duplicate entry '070-111 11 11' for key 'owner.phone'
 ```
-
 
 ## Del C
 
