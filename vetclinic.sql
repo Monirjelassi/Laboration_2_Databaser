@@ -1,3 +1,4 @@
+-- Del A, uppgift 2
 DROP DATABASE IF EXISTS vetclinic;
 CREATE DATABASE vetclinic;
 USE vetclinic;
@@ -28,6 +29,7 @@ CREATE TABLE visit
     FOREIGN KEY (pet_id) REFERENCES pet (pet_id)
 );
 
+-- Del A, uppgift 3
 INSERT INTO owner (name, phone)
 VALUES ('Anna Berg', '070-111 11 11');
 INSERT INTO owner (name, phone)
@@ -61,4 +63,24 @@ VALUES ('2026-02-28', 'Tandkontroll', 350, 4);
 SELECT COUNT(*) FROM owner;
 SELECT COUNT(*) FROM pet;
 SELECT COUNT(*) FROM visit;
+
+-- Del B, uppgift 4
+ALTER TABLE pet MODIFY name VARCHAR(255) NOT NULL;
+ALTER TABLE owner ADD UNIQUE (phone);
+ALTER TABLE visit ADD CHECK (fee >= 0);
+
+-- Del B, uppgift 5.1
+-- INSERT INTO pet (name, species, owner_id)
+-- VALUES ('Barbro', 'Hund', 99);
+/* Ger felmeddelande:
+[23000][1452] Cannot add or update a child row: a foreign key
+constraint fails (`vetclinic`.`pet`, CONSTRAINT `pet_ibfk_1`
+FOREIGN KEY (`owner_id`) REFERENCES `owner` (`owner_id`)) */
+
+-- Del B, uppgift 5.2
+-- INSERT INTO owner (name, phone)
+-- VALUES ('Captain America', '070-111 11 11');
+/* Ger felmeddelande:
+   [23000][1062] Duplicate entry '070-111 11 11' for key 'owner.phone'
+ */
 
