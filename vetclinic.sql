@@ -75,12 +75,19 @@ ALTER TABLE visit ADD CHECK (fee >= 0);
 /* Ger felmeddelande:
 [23000][1452] Cannot add or update a child row: a foreign key
 constraint fails (`vetclinic`.`pet`, CONSTRAINT `pet_ibfk_1`
-FOREIGN KEY (`owner_id`) REFERENCES `owner` (`owner_id`)) */
+FOREIGN KEY (`owner_id`) REFERENCES `owner` (`owner_id`))
+*/
 
 -- Del B, uppgift 5.2
 -- INSERT INTO owner (name, phone)
 -- VALUES ('Captain America', '070-111 11 11');
 /* Ger felmeddelande:
    [23000][1062] Duplicate entry '070-111 11 11' for key 'owner.phone'
- */
+*/
 
+-- Del B, uppgift 6
+START TRANSACTION;
+INSERT INTO owner (name, phone)
+VALUES ('Oscar Krusnell', '070-555 55 55');
+UPDATE pet SET owner_id = LAST_INSERT_ID() WHERE pet_id = 4;
+COMMIT;
