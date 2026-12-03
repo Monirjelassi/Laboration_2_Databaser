@@ -35,16 +35,33 @@ FOREIGN KEY (`owner_id`) REFERENCES `owner` (`owner_id`))
 
 **SQL från JDBC:**
 
+Här skrev jag SQL:en själv i koden.
+
 ```sql
--- Klistra in SQL här
+SELECT pet_id, name, species, owner_id FROM pet
 ```
 
 **SQL från JPA/Hibernate:**
 
+Här skrev jag ingen SQL. Jag skrev bara `FROM Pet`. Hibernate
+skapade SQL:en själv. Jag hittade den i konsolen genom att slå på
+SQL-loggning (`hibernate.show_sql`).
+
 ```sql
--- Klistra in SQL här
+select
+    p1_0.pet_id,
+    p1_0.name,
+    p1_0.owner_id,
+    p1_0.species
+from
+    pet p1_0
 ```
 
 **Skillnader:**
 
-<!-- Beskriv skillnaderna här -->
+- I JDBC skriver jag SQL:en själv. I JPA gör Hibernate det åt mig.
+- Hibernate lägger till ett alias, `p1_0`, framför kolumnerna.
+- Kolumnerna kommer i en annan ordning.
+- JDBC ger mig rader som jag läser ut själv. JPA ger mig
+  färdiga `Pet`-objekt.
+- Resultatet blir ändå samma: samma fem djur skrivs ut.
