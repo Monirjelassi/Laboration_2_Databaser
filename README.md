@@ -65,4 +65,7 @@ from
 - JDBC ger mig rader som jag läser ut själv. JPA ger mig
   färdiga `Pet`-objekt.
 
+## Miljövariabler
+
+`MYSQL_URL`, `MYSQL_USER` och `MYSQL_PASS`
 

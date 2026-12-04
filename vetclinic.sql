@@ -60,9 +60,9 @@ VALUES ('2026-01-20', 'Hälta', 800, 3),
 INSERT INTO visit (visit_date, diagnosis, fee, pet_id)
 VALUES ('2026-02-28', 'Tandkontroll', 350, 4);
 
-SELECT COUNT(*) FROM owner;
-SELECT COUNT(*) FROM pet;
-SELECT COUNT(*) FROM visit;
+SELECT COUNT(*) FROM owner;  -- 4
+SELECT COUNT(*) FROM pet;    -- 5
+SELECT COUNT(*) FROM visit;  -- 6
 
 -- Del B, uppgift 4
 ALTER TABLE pet MODIFY name VARCHAR(255) NOT NULL;
