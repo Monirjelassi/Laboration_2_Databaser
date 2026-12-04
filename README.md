@@ -64,4 +64,5 @@ from
 - Kolumnerna kommer i en annan ordning.
 - JDBC ger mig rader som jag läser ut själv. JPA ger mig
   färdiga `Pet`-objekt.
-- Resultatet blir ändå samma: samma fem djur skrivs ut.
+
+
